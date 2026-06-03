@@ -1,0 +1,93 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Sophisticated background glowing radial indicator -->
+    <path
+        android:pathData="M 54 12 A 42 42 0 1 1 53.99 12 Z"
+        android:strokeWidth="1">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:centerX="54"
+                android:centerY="54"
+                android:gradientRadius="48"
+                android:type="radial">
+                <item android:color="#3300C853" android:offset="0.0" />
+                <item android:color="#0011171D" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Background Tech Grid Lines -->
+    <path
+        android:pathData="M 27 15 L 27 93 M 54 15 L 54 93 M 81 15 L 81 93 M 15 27 L 93 27 M 15 54 L 93 54 M 15 81 L 93 81"
+        android:strokeWidth="0.8"
+        android:strokeColor="#1AFFFFFF" />
+
+    <!-- Rising Growth Path & Arrow Head (Green to Gold theme) -->
+    <path
+        android:pathData="M 24 82 C 40 78 48 48 66 38 L 82 22"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="7">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:startX="24"
+                android:startY="82"
+                android:endX="82"
+                android:endY="22"
+                android:type="linear">
+                <item android:color="#00C853" android:offset="0.0" />
+                <item android:color="#FFD700" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Arrow Head -->
+    <path
+        android:pathData="M 64 21 L 83 21 L 83 40"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="7">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:startX="64"
+                android:startY="21"
+                android:endX="83"
+                android:endY="40"
+                android:type="linear">
+                <item android:color="#00C853" android:offset="0.0" />
+                <item android:color="#FFD700" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Rupee vector symbol ₹ drawing -->
+    <!-- Bar 1 -->
+    <path
+        android:pathData="M 36 38 L 56 38"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:strokeColor="#FFD700" />
+    <!-- Bar 2 -->
+    <path
+        android:pathData="M 34 47 L 54 47"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:strokeColor="#FFD700" />
+    <!-- Curved spine & Slanted leg -->
+    <path
+        android:pathData="M 42 38 L 42 47 C 54 52 42 61 42 61 L 55 79"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeColor="#FFD700" />
+
+    <!-- Interactive glowing apex dot -->
+    <path
+        android:pathData="M 83 21 A 3.5 3.5 0 1 1 82.99 21 Z"
+        android:fillColor="#FFFFD700" />
+</vector>

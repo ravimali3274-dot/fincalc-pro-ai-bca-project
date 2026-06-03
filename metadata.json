@@ -1,0 +1,6 @@
+{
+  "name": "FinCalc Pro AI",
+  "description": "A premium, startup-grade financial calculator and AI assistant suite in dark theme styled for Groww/Zerodha aesthetic.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
